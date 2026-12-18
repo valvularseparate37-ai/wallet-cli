@@ -150,4 +150,12 @@ shadowJar {
     classifier = null
     version = null
     mergeServiceFiles() //  https://github.com/grpc/grpc-java/issues/10853
+    $ git clone https://github.com/tronprotocol/wallet-cli.git
+$ cd wallet-cli/java && ./gradlew build && cd build/libs
+$ java -jar wallet-cli.jar        # opens the interactive prompt
+> RegisterWallet                  # prompts twice for the password, then for mnemonic length
+> Login                           # unlock it
+> GetAddress                      # your TRON address
+> GetBalance                      # TRX balance
 }
+
